@@ -20,6 +20,6 @@ We also are looking to grow in the number of vendors supporting the TCK.  All yo
 
 Contributing tests cases will also benefit you in the same way it benefits the users above:  your investment in DMN details is more protected if there are running, reusable tests that run the way your software runs, and are available to all vendors to run.  In the detailed areas that the written spec can not possibly cover, your contributed tests may actually be setting the standard in a very real way. 
 
-You will also benefit by joining into the weekly discussion of the current state of the DMN standard.  Discussions of problems areas that others are encountering might be a tip to address those areas yourself before your user base gets there.  Every vendor who has joined
+You will also benefit by joining into the weekly discussion of the current state of the DMN standard.  Discussions of problems areas that others are encountering might be a tip to address those areas yourself before your user base gets there.  Every vendor who has joined has invariably discovered gaps in their implementation that they were able to address quickly.
 
 # Don't wait, join today
