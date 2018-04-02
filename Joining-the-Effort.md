@@ -1,0 +1,19 @@
+If you are interested in joinin the DMK TCK team, please send an email to Keith Swenson, at kswenson@us.fujitsu.com.   Be sure to include:
+
+* Who you are
+* What organization you represent
+* What your interest is
+* Whether you are a user or vendor of DMN technology
+
+!Users of DMN Technology
+
+We are welcoming new members readily.  We are specifically looking for users of DMN who can contribute DMN models as tests.  Such a contribution is good in a number of ways:
+
+* Your test case will be reviewed by experts for consistency with the current standard.
+* As new version of vendor products come out, they can be tested against your model, to be sure that nothing you depend on is changed in an adverse way.
+
+As a result, the risk you carry in your investment in DMN is reduced somewhat.  And, you are insuring that DMN as a market is more likely to succeed for the long term.
+
+!Vendors of DMN Technology
+
+We also are looking to grow in the number of vendors supporting the TCK.  All you have to do is to pull a copy of the tests; set up your own runner to run them and package the results in the proper CSV format; and submit the results back to GitHub as a pull request.  You will benefit from the best and most complete set of DMN tests available.  You results will be published along side all the other top DMN vendors.  Simply participating at the minimal level shows that you are an essential player in the DMN field.
