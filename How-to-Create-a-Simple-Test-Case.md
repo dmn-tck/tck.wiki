@@ -39,11 +39,11 @@ Below is a template of a test case with tokens in the places to be filled in.
         <testCase id="{3}">
             <description>{4}</description>
             <inputNode name="{5}">
-                <value xsi:type="{9}">{6}</value>
+                <value xsi:type="{6}">{7}</value>
             </inputNode>
-            <resultNode name="{7}" type="decision">
+            <resultNode name="{8}" type="decision">
                 <expected>
-                    <value>{8}</value>
+                    <value>{9}</value>
                 </expected>
             </resultNode>
         </testCase>
@@ -69,6 +69,37 @@ In the spot marked `{1}` above, put the entire name of the DMN file, exactly as 
 
 You can specify as many labels as you want.  Please check with the [Glossary](https://dmn-tck.github.io/tck/glossary.html) to get suggestions for the labels to use.  The labels are used to group certain results together, and to help people to find tests that they might be interested in, but they don't effect the running of the tests in any way.  
 
-## 3 - texst case id
+## 3 - test case id
 
-Within the test file, each test case must have a unique ID
+Within the test file, each test case must have a unique ID.  The actual id values does not matter, only that it is unique.  The first test case in the file is generally numbered "001" and each one following has an incremental number.  The id can also be non numeric.
+
+The "testCase" tag surrounds all of the elements of an individual test.  Each test case run independent of anything else in the file.  TestCases must be designed so they can be run individually, as part of a longer running process, and the cases might be run in any order.  Each test case will be completed before trying to run another test case. 
+
+## 4 - test case description
+
+Be descriptive in order to let people know that the purpose of the test cases is, what it is trying to test.  This information is reflected to the web site where it will be the only description of the test case, and at that location there input and output values are not visible, so be as succinct and complete and possible.  The description does not effect the running of the tests in any way.
+
+## 5 - input node name
+
+This example has only one input, but in general a test may have any number of input values.  Each input value must be associated with a name of an input to the DMN model, specified by an "inputData" tag in the model.    In this example, the only input value is named "Full Name" and so the input node must also be named "Full Name".
+
+## 6 - input value type
+
+The value tag exists within the input node tag to contain the value that will be set into that name and given to the model.   You may optionally specify the type.  The runners look at the data and attempt to determine the type from the form of the data.  For example, the value "1006" contains only numerals and will be assumed to be a number.  BUT, if you want this to be treated as a string for the test, or as a date, then you will need to specify the type in order to overrid what the runner would normally assume.
+
+## 7 - input value
+
+This is where you specify the actual value that will be associated with that input name.
+
+## 8 - result name
+
+The dmn model will produce a result.  It may produce multiple results, and each result has a name.  A given decision (defined by decision tags) will have a name, and there is also a variable (defined by a variable tag) which has the name name.  That name used in both of these places is the name of the output.
+
+I believe the decision and the variable always have the same name, but I am not sure at this moment.   All of the current test cases are consistent with this, but I am not sure if this is a convention or a requirement.
+
+## 9 - result value
+
+This is where you place the actual value that will be used to compare with the output of the model.  IF the values are the same, then the test passes.  If not, it fails.
+
+
+
