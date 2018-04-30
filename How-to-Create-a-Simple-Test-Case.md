@@ -55,9 +55,9 @@ Generally tests will employ names that repeat each other.  This is not required.
 
 Create a folder with the name of the test set:  "0001-input-data-string".   
 
-Usually the test file has a name of the test set with "-test-01-xml" at the end.   Thus for this case we might name the file "0001-input-data-string-test-01-xml"
+The test file has the same name of the test set with a "-test-99.xml" suffix, where 99 is replaced by an incremental counter.  Thus for this case we might name the file "0001-input-data-string-test-01.xml"
 
-The DMN file also by convention has the same name as the test set as well.  Thus the DMN file would be named "0001-input-data-string.dmn"  It is not required to have this name, because the test file actually specifies the exact name of the MDN file, but it is just the most common convention.
+The DMN file also by convention has the same name as the test set as well.  Thus the DMN file would be named "0001-input-data-string.dmn"  It is not required to have this name, because the test file actually specifies the exact name of the DMN file, but it is a convention used by the test runners to execute the tests.
 
 You might have some other files in the folder, but these are expected to be supporting documentation.  Often a PDF files is included that shows the DMN diagram, but that is not required.  These are ignored as far as the testing is concerned.
 
@@ -73,7 +73,7 @@ You can specify as many labels as you want.  Please check with the [Glossary](ht
 
 Within the test file, each test case must have a unique ID.  The actual id values does not matter, only that it is unique.  The first test case in the file is generally numbered "001" and each one following has an incremental number.  The id can also be non numeric.
 
-The "testCase" tag surrounds all of the elements of an individual test.  Each test case run independent of anything else in the file.  TestCases must be designed so they can be run individually, as part of a longer running process, and the cases might be run in any order.  Each test case will be completed before trying to run another test case. 
+The "testCase" tag surrounds all of the elements of an individual test.  Each test case runs independently of anything else in the file.  TestCases must be designed so they can be run individually, as part of a longer running process, and the cases might be run in any order.  Each test case will be completed before trying to run another test case. 
 
 ## 4 - test case description
 
@@ -81,11 +81,11 @@ Be descriptive in order to let people know that the purpose of the test cases is
 
 ## 5 - input node name
 
-This example has only one input, but in general a test may have any number of input values.  Each input value must be associated with a name of an input to the DMN model, specified by an "inputData" tag in the model.    In this example, the only input value is named "Full Name" and so the input node must also be named "Full Name".
+This example has only one input, but in general a test may have any number of input values.  Each input value must be associated with a name of an input to the DMN model, specified by an "inputData" tag or a "decision" tag in the model. In this example, the only input value is named "Full Name" and so the input node must also be named "Full Name".
 
 ## 6 - input value type
 
-The value tag exists within the input node tag to contain the value that will be set into that name and given to the model.   You may optionally specify the type.  The runners look at the data and attempt to determine the type from the form of the data.  For example, the value "1006" contains only numerals and will be assumed to be a number.  BUT, if you want this to be treated as a string for the test, or as a date, then you will need to specify the type in order to overrid what the runner would normally assume.
+The value tag exists within the input node tag to contain the value that will be set into that name and given to the model.   You may optionally specify the type.  The runners look at the data and attempt to determine the type from the form of the data or by inspecting the model.  For example, the value "1006" contains only numerals and might be assumed to be a number in some runners or a type as defined in the model for others.  If you want to ensure no ambiguity and for the input to be treated explicitly as a given type, like a string for instance, then you will need to specify the type in order to override what the runner would normally assume.
 
 ## 7 - input value
 
@@ -93,9 +93,7 @@ This is where you specify the actual value that will be associated with that inp
 
 ## 8 - result name
 
-The dmn model will produce a result.  It may produce multiple results, and each result has a name.  A given decision (defined by decision tags) will have a name, and there is also a variable (defined by a variable tag) which has the name name.  That name used in both of these places is the name of the output.
-
-I believe the decision and the variable always have the same name, but I am not sure at this moment.   All of the current test cases are consistent with this, but I am not sure if this is a convention or a requirement.
+The dmn model will produce a result.  It may produce multiple results, and each result has a name.  A given decision (defined by decision tags) will have a name, and there is also a variable (defined by a variable tag) which has the same name.  That name used in both of these places is the name of the output.
 
 ## 9 - result value
 
