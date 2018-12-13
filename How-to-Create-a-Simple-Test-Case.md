@@ -51,7 +51,11 @@ Below is a template of a test case with tokens in the places to be filled in.
 
 ## Naming
 
-Generally tests will employ names that repeat each other.  This is not required.  The test case file specifies any number of separate test cases.  The entire set of tests might be called a test set.  Pick a good name for the test set.  This name starts with a unique test set number (to simply references to it) and then some explanation text using hyphens between the words.  In this example, the test set is named "0001-input-data-string".   
+Generally tests will employ names that repeat each other.  This is not required.  The test case file specifies any number of separate test cases.  The entire set of tests might be called a test set.  Pick a good name for the test set.  This name starts with a unique test set number (to simply references to it) and then some explanation text using hyphens between the words.
+
+There is currently an agreement that the number range from 1000..2000 is reserved for auto generated test cases of by ACTICO DMN Runtime (ref: https://github.com/dmn-tck/tck/pull/204#issuecomment-445715352), so leaving reserved that number range for ACTICO contributions it is advised to pick the next _set number_ available; or alternatively ask to reserve a new range if planning to submit several auto generated test cases.
+
+In this example, the test set is named "0001-input-data-string".   
 
 Create a folder with the name of the test set:  "0001-input-data-string".   
 
