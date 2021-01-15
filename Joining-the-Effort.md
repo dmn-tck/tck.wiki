@@ -1,4 +1,4 @@
-If you are interested in joinin the DMK TCK team, please send an email to Keith Swenson, at kswenson@us.fujitsu.com.   Be sure to include:
+If you are interested in joinin the DMK TCK team, please send an email to Keith Swenson, at kswenson@fujitsu.com.   Be sure to include:
 
 * Who you are
 * What organization you represent
