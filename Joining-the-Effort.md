@@ -1,4 +1,8 @@
-If you are interested in joinin the DMK TCK team, please send an email to Keith Swenson, at kswenson@fujitsu.com.   Be sure to include:
+If you are interested in joining the DMK TCK team, please introduce yourself using the [GitHub Discussion](https://github.com/dmn-tck/tck/discussions) board.
+
+Alternatively, you can send an email to Matteo Mortari: `mmortari` AT `redhat.com`. 
+
+Be sure to include:
 
 * Who you are
 * What organization you represent
